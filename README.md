@@ -3,7 +3,7 @@
 Skill cho Claude: nối nhạc bằng tonal SFX.
 
 ## Cài
-    git clone <URL repo này> ~/.claude/skills/tonal-transition
+    git clone https://github.com/capntk11-a11y/tonal-transition ~/.claude/skills/tonal-transition
 
 ## Nghe thử một chỗ nối
 Cần `ffmpeg`, Python 3 và `numpy`.
